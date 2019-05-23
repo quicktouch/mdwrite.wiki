@@ -2,7 +2,9 @@
 >维基百科   
 `Markdown`是一种[轻量级标记语言](https://zh.wikipedia.org/wiki/轻量级标记语言)，创始人为[约翰·格鲁伯](https://zh.wikipedia.org/wiki/約翰·格魯伯)（英语：John Gruber）。它允许人们“使用易读易写的纯文本格式编写文档，然后转换成有效的XHTML（或者HTML）文档”。
 
-语法的演示可以看[作业部落markdown](https://www.zybuluo.com/mdeditor). 
+语法的演示可以看[作业部落markdown](https://www.zybuluo.com/mdeditor)。
+
+一般来说`#`、图片`![](url)`、有序列表、无需列表、代码段、代码块、加粗、删除线等基本一般都是支持的。 不同的解析工具对markdown的支持有所不同,例如公示、`[toc]`等
 
 注意:
 
