@@ -4,5 +4,8 @@
 
 语法的演示可以看[作业部落markdown](https://www.zybuluo.com/mdeditor). 
 
-markdown只是一种语法约定,具体显示效果与具体的 ***解析工具*** 以及  ***样式有关***。
- 
+注意:
+
+- markdown只是一种语法约定,具体显示效果与具体的 ***解析工具*** 以及  ***样式有关***。
+
+- 很多markdown编辑器支持直接显示html标签,因此更加灵活,如`<button>我是一个按钮</button>`。
